@@ -5,9 +5,7 @@
 ![Status](https://img.shields.io/badge/status-learning%20project-yellow.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
-A lightweight Python AI agent built with Google's Gemini API that can
-**call functions, use tools, and complete tasks**
-like a basic coding assistant.
+A lightweight Python AI agent built with Google's Gemini API with basic tool/function calling to run simple file and code operations. 
 
 ------------------------------------------------------------------------
 
@@ -92,15 +90,6 @@ uv run main.py "run tests.py" --verbose
 
 ------------------------------------------------------------------------
 
-## 🧪 Example Behavior
-
-Calling function: get_files_info\
-Calling function: get_file_content\
-Calling function: run_python_file\
--\> Ran 9 tests in 0.000s OK
-
-------------------------------------------------------------------------
-
 ## ⚙️ Project Structure
 
     .
@@ -117,25 +106,3 @@ Calling function: run_python_file\
     │       └── calculator.py
     └── README.md
 
-------------------------------------------------------------------------
-
-## 🧹 Notes
-
--   No fallback system
--   Pure Gemini tool-calling agent
--   Built for learning how AI agents work
-
-------------------------------------------------------------------------
-
-## 🧩 Future Ideas
-
--   Memory system
--   Web search tool
--   Multi-agent collaboration
--   Streaming responses
-
-------------------------------------------------------------------------
-
-## 📜 License
-
-MIT
